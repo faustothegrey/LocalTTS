@@ -1,0 +1,11 @@
+{
+  "id": "localtts",
+  "description": "Speak through this Mac, transcribe local audio files, and deliver live transcripts after speech pauses on the default audio input",
+  "transport": "streamable-http",
+  "url": "http://127.0.0.1:3340/mcp",
+  "launchAgent": "com.fausto.localtts-mcp",
+  "auth": {
+    "type": "bearer",
+    "tokenFile": "~/Library/Application Support/LocalTTS/mcp-token"
+  }
+}
